@@ -4,8 +4,13 @@
     "slug": "prayer-app",
     "version": "1.0.0",
     "orientation": "portrait",
+    "icon": "./icon.png",
     "android": {
-      "package": "com.uvvjchy.prayerapp"
+      "package": "com.uvvjchy.prayerapp",
+      "adaptiveIcon": {
+        "foregroundImage": "./icon.png",
+        "backgroundColor": "#262d35"
+      }
     },
     "plugins": ["expo-location", "expo-notifications"]
   }
